@@ -1,0 +1,19 @@
+# 忽略 Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 忽略模型文件（大文件不上传）
+*.gguf
+
+# 忽略你的测试数据和生成的翻译结果
+待翻译模板.txt
+翻译完成.txt
+深度提取结果.txt
+
+# 忽略 IDE 和系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
